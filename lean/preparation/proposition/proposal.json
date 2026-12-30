@@ -1,0 +1,93 @@
+{
+  "clauses": [
+    {
+      "excerpt": "a remaining subset $A$ of $G$ of size $M \\ge 3n/4$",
+      "id": "subset",
+      "lean_fragment": "3 * Fintype.card G ≤ 4 * A.card →",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "Orthogonality of a nontrivial character gives",
+      "id": "character",
+      "lean_fragment": "(∃ g : G, χ g ≠ 1) →",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "\\left|\\sum_{a \\in A} \\chi(a)\\right| \\le n - M",
+      "id": "missing",
+      "lean_fragment": "‖∑ a ∈ A, χ a‖ ≤ (Fintype.card G : ℝ) - (A.card : ℝ) ∧",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "\\le M/3",
+      "id": "third",
+      "lean_fragment": "(Fintype.card G : ℝ) - (A.card : ℝ) ≤ (A.card : ℝ) / 3",
+      "source": "README.md"
+    }
+  ],
+  "environment": {
+    "lean_toolchain": "leanprover/lean4:v4.35.0",
+    "mathlib_revision": "56a005855ea17e0b0958f73ec801ae140b0a1679"
+  },
+  "kind": "written-result",
+  "producer_operation": "site-publication-18bb6c4c31c8eb5a570c531117c8eea99322cb86",
+  "reading": {
+    "en": {
+      "contribution": "The bound is a reusable quantitative form of orthogonality: removing at most a quarter of a group cannot leave a large character sum. It is the single input from character theory in the proof of the block estimate.",
+      "credit": "Weiming Kong states this bound in the cited preprint and derives it from the classical orthogonality of characters. The preprint discloses the use of AI research agents and has not been peer reviewed.",
+      "motivation": "How large can a nontrivial character sum be over a subset that misses at most a quarter of the group?",
+      "statement": "Let $G$ be a finite abelian group of order $n$, let $\\chi$ be a nontrivial character of $G$ and let $A\\subseteq G$ have $M\\ge 3n/4$ elements. Then $$\\left|\\sum_{a\\in A}\\chi(a)\\right|\\le n-M\\le\\frac{M}{3}.$$",
+      "title": "Character sums over large subsets of a finite abelian group"
+    },
+    "zh": {
+      "contribution": "这是正交性的一个可复用的定量形式：从群中去掉至多四分之一的元素后，特征和不可能很大。分块估计的证明中只在这里用到特征理论。",
+      "credit": "Weiming Kong 在所引预印本中写出这一估计，并由经典的特征正交性推出。预印本声明使用了 AI 研究代理，尚未经同行评议。",
+      "motivation": "在至多缺少群中四分之一元素的子集上，非平凡特征的和最大能有多大？",
+      "statement": "设 $G$ 是 $n$ 阶有限阿贝尔群，$\\chi$ 是 $G$ 的非平凡特征，$A\\subseteq G$ 有 $M\\ge 3n/4$ 个元素。则 $$\\left|\\sum_{a\\in A}\\chi(a)\\right|\\le n-M\\le\\frac{M}{3}.$$",
+      "title": "有限阿贝尔群大子集上的特征和估计"
+    }
+  },
+  "repository": "lean4human/L4H-20261230-100034-4B50-NontrivialCharacterSumOverLargeSubsetIsSmall",
+  "review_scope": {
+    "boundary_cases": "When the subset is the whole group the first bound is zero, which is the orthogonality relation. A nontrivial character forces the order to be at least two. The size condition is stated without division as three times the order being at most four times the subset size.",
+    "correspondence": {
+      "conclusion": "The modulus of the character sum over the subset is at most the number of group elements outside the subset, and that number is at most one third of the subset size.",
+      "correspondence": "Characters are additive characters with complex values. The modulus is the complex norm. The two printed inequalities are stated as a conjunction.",
+      "definitions": "An additive character of the group with values in the complex numbers sends sums to products. It is nontrivial when some value differs from one.",
+      "hypotheses": "The group is finite and abelian, the character is nontrivial and the subset has at least three quarters of the elements.",
+      "reviewer": "site-review-eFEMmdeCTphoZhPxZitmApGfPdJTUpFQ-tzd1L6hCos",
+      "scope": "Only the displayed character sum bound. The moment estimates that follow it are a separate derived point.",
+      "source_statement": "Let $G$ be a finite abelian group of order $n$, let $\\chi$ be a nontrivial character of $G$ and let $A\\subseteq G$ have $M\\ge 3n/4$ elements. Then $$\\left|\\sum_{a\\in A}\\chi(a)\\right|\\le n-M\\le\\frac{M}{3}.$$"
+    },
+    "dependencies": "Mathlib additive characters, finite sums over finite sets, complex norms and the orthogonality relation for nontrivial additive characters.",
+    "domains": "Finite additive commutative groups in the lowest universe, complex valued additive characters and finite subsets.",
+    "nonvacuity": "For the cyclic group of order four, the character sending the generator to the imaginary unit and a subset of three elements satisfy the hypotheses.",
+    "preparer": "site-publication-18bb6c4c31c8eb5a570c531117c8eea99322cb86",
+    "reviewer": "site-review-eFEMmdeCTphoZhPxZitmApGfPdJTUpFQ-tzd1L6hCos",
+    "source_sha256": "3cce0a222880e7beeff344323459fbdf804c55ea4d14db05f5e224bdd4d8815b",
+    "target_digest": "ef90c30e2ed3b0cca883ae3fd1e49c83f02cea80a406c632f838b332a4b4c595"
+  },
+  "schema": "mathesis.paper-target-proposal.v1",
+  "source": {
+    "authors": [
+      "Weiming Kong"
+    ],
+    "locator": "Section 2 Joint block-sum estimates, page 2, proof of Lemma 1, displayed bound after the sentence beginning Orthogonality of a nontrivial character gives",
+    "path": "README.md",
+    "prior_credit": "Weiming Kong states this bound in the cited preprint and derives it from the classical orthogonality of characters. The preprint discloses the use of AI research agents and has not been peer reviewed.",
+    "revision": "18bb6c4c31c8eb5a570c531117c8eea99322cb86",
+    "sha256": "3cce0a222880e7beeff344323459fbdf804c55ea4d14db05f5e224bdd4d8815b"
+  },
+  "source_digest": "3cce0a222880e7beeff344323459fbdf804c55ea4d14db05f5e224bdd4d8815b",
+  "sources": {
+    "README.md": {
+      "sha256": "3cce0a222880e7beeff344323459fbdf804c55ea4d14db05f5e224bdd4d8815b"
+    }
+  },
+  "target": {
+    "lean": "import Mathlib\n\nopen scoped BigOperators\n\ndef wishpool_target_prop : Prop :=\n  ∀ (G : Type) [AddCommGroup G] [Fintype G] [DecidableEq G] (χ : AddChar G ℂ) (A : Finset G),\n    (∃ g : G, χ g ≠ 1) →\n    3 * Fintype.card G ≤ 4 * A.card →\n    ‖∑ a ∈ A, χ a‖ ≤ (Fintype.card G : ℝ) - (A.card : ℝ) ∧\n    (Fintype.card G : ℝ) - (A.card : ℝ) ≤ (A.card : ℝ) / 3\n",
+    "state": "preparing",
+    "target_digest": "ef90c30e2ed3b0cca883ae3fd1e49c83f02cea80a406c632f838b332a4b4c595"
+  },
+  "target_id": "proposition"
+}
