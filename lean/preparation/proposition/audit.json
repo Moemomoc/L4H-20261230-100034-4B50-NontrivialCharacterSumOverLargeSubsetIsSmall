@@ -1,0 +1,61 @@
+{
+  "clauses": [
+    {
+      "boundary_cases": "For the full group the character sum is zero, and the complement bound is zero. The cyclic group of order eight and a subset of size six realizes the size cutoff.",
+      "clause": "subset",
+      "conclusion": "The size premise is equivalent to the real inequality that the subset has at least three quarters of the total elements.",
+      "definitions": "Multiplying by four expresses the cardinality comparison without fractional natural arithmetic.",
+      "dependencies": "Vanishing of a whole-group sum comes from translation by an element with character value different from one. The complement is bounded by its cardinality by unit modulus. Linear arithmetic gives the final comparison.",
+      "hypotheses": "The group is finite and additive commutative, and the subset size satisfies the cleared-denominator three-quarters condition. The complex-valued additive character has a value different from one.",
+      "nonvacuity": "The sign character on the group of order eight is nontrivial; a six-element subset makes both size inequalities substantive.",
+      "quantifiers": "The finite subset can be any fiber remainder of the required size, and the Lean assertion covers all such subsets.",
+      "scope_and_credit": "The two inequalities are from Kong's proof of Lemma 1. Whole-group orthogonality is standard and already available in Mathlib.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "For the full group the character sum is zero, and the complement bound is zero. The cyclic group of order eight and a subset of size six realizes the size cutoff.",
+      "clause": "character",
+      "conclusion": "Full-group orthogonality holds for each such nontrivial character.",
+      "definitions": "In a finite group every character value has finite multiplicative order, hence unit norm. The witness excludes the constant-one character.",
+      "dependencies": "Vanishing of a whole-group sum comes from translation by an element with character value different from one. The complement is bounded by its cardinality by unit modulus. Linear arithmetic gives the final comparison.",
+      "hypotheses": "The group is finite and additive commutative, and the subset size satisfies the cleared-denominator three-quarters condition. The complex-valued additive character has a value different from one.",
+      "nonvacuity": "The sign character on the group of order eight is nontrivial; a six-element subset makes both size inequalities substantive.",
+      "quantifiers": "Any additive character into the complex numbers can be chosen, subject to witnessing one nonidentity value.",
+      "scope_and_credit": "The two inequalities are from Kong's proof of Lemma 1. Whole-group orthogonality is standard and already available in Mathlib.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "For the full group the character sum is zero, and the complement bound is zero. The cyclic group of order eight and a subset of size six realizes the size cutoff.",
+      "clause": "missing",
+      "conclusion": "The sum over the subset is the negative of the sum over its complement, so its modulus is at most the missing count.",
+      "definitions": "The missing count is the cardinality of its set complement, computed as the group order minus the subset cardinality.",
+      "dependencies": "Vanishing of a whole-group sum comes from translation by an element with character value different from one. The complement is bounded by its cardinality by unit modulus. Linear arithmetic gives the final comparison.",
+      "hypotheses": "The group is finite and additive commutative, and the subset size satisfies the cleared-denominator three-quarters condition. The complex-valued additive character has a value different from one.",
+      "nonvacuity": "The sign character on the group of order eight is nontrivial; a six-element subset makes both size inequalities substantive.",
+      "quantifiers": "The modulus assertion applies to each admissible subset, even when it equals the full group.",
+      "scope_and_credit": "The two inequalities are from Kong's proof of Lemma 1. Whole-group orthogonality is standard and already available in Mathlib.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "For the full group the character sum is zero, and the complement bound is zero. The cyclic group of order eight and a subset of size six realizes the size cutoff.",
+      "clause": "third",
+      "conclusion": "Multiplying the given size inequality out yields three times the missing count at most the subset size.",
+      "definitions": "The expression on the right is one third of the subset cardinality, interpreted as a real number.",
+      "dependencies": "Vanishing of a whole-group sum comes from translation by an element with character value different from one. The complement is bounded by its cardinality by unit modulus. Linear arithmetic gives the final comparison.",
+      "hypotheses": "The group is finite and additive commutative, and the subset size satisfies the cleared-denominator three-quarters condition. The complex-valued additive character has a value different from one.",
+      "nonvacuity": "The sign character on the group of order eight is nontrivial; a six-element subset makes both size inequalities substantive.",
+      "quantifiers": "The second inequality uses the same subset and the same size premise as the first one.",
+      "scope_and_credit": "The two inequalities are from Kong's proof of Lemma 1. Whole-group orthogonality is standard and already available in Mathlib.",
+      "verdict": "matches"
+    }
+  ],
+  "disposition": "supported",
+  "omitted_source_clauses": [],
+  "proposal_digest": "9fae4cf223509b486a8fa0ef16bf3227497569605373e1cc83a074ac53ac09c7",
+  "repository": "lean4human/L4H-20261230-100034-4B50-NontrivialCharacterSumOverLargeSubsetIsSmall",
+  "reviewer_operation": "site-review-eFEMmdeCTphoZhPxZitmApGfPdJTUpFQ-tzd1L6hCos",
+  "schema": "mathesis.paper-target-audit.v1",
+  "source_completeness_argument": "The source display binds an arbitrary remaining subset of at least three quarters of the group and a nontrivial character. The target makes both premises explicit and reproduces both inequalities of the single chain.",
+  "source_digest": "3cce0a222880e7beeff344323459fbdf804c55ea4d14db05f5e224bdd4d8815b",
+  "target_id": "proposition"
+}

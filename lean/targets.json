@@ -12,18 +12,6 @@
   "targets": {
     "proposition": {
       "kind": "written-result",
-      "state": "preparing",
-      "target_digest": "ef90c30e2ed3b0cca883ae3fd1e49c83f02cea80a406c632f838b332a4b4c595",
-      "source": {
-        "revision": "18bb6c4c31c8eb5a570c531117c8eea99322cb86",
-        "path": "README.md",
-        "sha256": "3cce0a222880e7beeff344323459fbdf804c55ea4d14db05f5e224bdd4d8815b",
-        "authors": [
-          "Weiming Kong"
-        ],
-        "locator": "Section 2 Joint block-sum estimates, page 2, proof of Lemma 1, displayed bound after the sentence beginning Orthogonality of a nontrivial character gives",
-        "prior_credit": "Weiming Kong states this bound in the cited preprint and derives it from the classical orthogonality of characters. The preprint discloses the use of AI research agents and has not been peer reviewed."
-      },
       "reading": {
         "en": {
           "statement": "Let $G$ be a finite abelian group of order $n$, let $\\chi$ be a nontrivial character of $G$ and let $A\\subseteq G$ have $M\\ge 3n/4$ elements. Then $$\\left|\\sum_{a\\in A}\\chi(a)\\right|\\le n-M\\le\\frac{M}{3}.$$",
@@ -35,7 +23,43 @@
           "title": "有限阿贝尔群大子集上的特征和估计",
           "value": "这是正交性的一个可复用的定量形式：从群中去掉至多四分之一的元素后，特征和不可能很大。分块估计的证明中只在这里用到特征理论。"
         }
-      }
+      },
+      "review": {
+        "boundary_cases": "When the subset is the whole group the first bound is zero, which is the orthogonality relation. A nontrivial character forces the order to be at least two. The size condition is stated without division as three times the order being at most four times the subset size.",
+        "correspondence": {
+          "conclusion": "The modulus of the character sum over the subset is at most the number of group elements outside the subset, and that number is at most one third of the subset size.",
+          "correspondence": "Characters are additive characters with complex values. The modulus is the complex norm. The two printed inequalities are stated as a conjunction.",
+          "definitions": "An additive character of the group with values in the complex numbers sends sums to products. It is nontrivial when some value differs from one.",
+          "hypotheses": "The group is finite and abelian, the character is nontrivial and the subset has at least three quarters of the elements.",
+          "reviewer": "site-review-eFEMmdeCTphoZhPxZitmApGfPdJTUpFQ-tzd1L6hCos",
+          "scope": "Only the displayed character sum bound. The moment estimates that follow it are a separate derived point.",
+          "source_statement": "Let $G$ be a finite abelian group of order $n$, let $\\chi$ be a nontrivial character of $G$ and let $A\\subseteq G$ have $M\\ge 3n/4$ elements. Then $$\\left|\\sum_{a\\in A}\\chi(a)\\right|\\le n-M\\le\\frac{M}{3}.$$"
+        },
+        "dependencies": "Mathlib additive characters, finite sums over finite sets, complex norms and the orthogonality relation for nontrivial additive characters.",
+        "domains": "Finite additive commutative groups in the lowest universe, complex valued additive characters and finite subsets.",
+        "evidence": {
+          "audit_sha256": "1e00ea9892adb61d0fc79d3c96f192b31749f5c13e8c834ecc983ed2556abb47",
+          "owner_pull_request": 1,
+          "proposal_sha256": "9fae4cf223509b486a8fa0ef16bf3227497569605373e1cc83a074ac53ac09c7"
+        },
+        "nonvacuity": "For the cyclic group of order four, the character sending the generator to the imaginary unit and a subset of three elements satisfy the hypotheses.",
+        "preparer": "site-publication-18bb6c4c31c8eb5a570c531117c8eea99322cb86",
+        "reviewer": "site-review-eFEMmdeCTphoZhPxZitmApGfPdJTUpFQ-tzd1L6hCos",
+        "source_sha256": "3cce0a222880e7beeff344323459fbdf804c55ea4d14db05f5e224bdd4d8815b",
+        "target_digest": "ef90c30e2ed3b0cca883ae3fd1e49c83f02cea80a406c632f838b332a4b4c595"
+      },
+      "source": {
+        "authors": [
+          "Weiming Kong"
+        ],
+        "locator": "Section 2 Joint block-sum estimates, page 2, proof of Lemma 1, displayed bound after the sentence beginning Orthogonality of a nontrivial character gives",
+        "path": "README.md",
+        "prior_credit": "Weiming Kong states this bound in the cited preprint and derives it from the classical orthogonality of characters. The preprint discloses the use of AI research agents and has not been peer reviewed.",
+        "revision": "18bb6c4c31c8eb5a570c531117c8eea99322cb86",
+        "sha256": "3cce0a222880e7beeff344323459fbdf804c55ea4d14db05f5e224bdd4d8815b"
+      },
+      "state": "ready",
+      "target_digest": "ef90c30e2ed3b0cca883ae3fd1e49c83f02cea80a406c632f838b332a4b4c595"
     }
   }
 }
