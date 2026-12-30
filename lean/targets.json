@@ -9,5 +9,33 @@
   "harness_revision": "2013bfc6f06d0a547d796402183209880f496026",
   "repository": "lean4human/L4H-20261230-100034-4B50-NontrivialCharacterSumOverLargeSubsetIsSmall",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "written-result",
+      "state": "preparing",
+      "target_digest": "ef90c30e2ed3b0cca883ae3fd1e49c83f02cea80a406c632f838b332a4b4c595",
+      "source": {
+        "revision": "18bb6c4c31c8eb5a570c531117c8eea99322cb86",
+        "path": "README.md",
+        "sha256": "3cce0a222880e7beeff344323459fbdf804c55ea4d14db05f5e224bdd4d8815b",
+        "authors": [
+          "Weiming Kong"
+        ],
+        "locator": "Section 2 Joint block-sum estimates, page 2, proof of Lemma 1, displayed bound after the sentence beginning Orthogonality of a nontrivial character gives",
+        "prior_credit": "Weiming Kong states this bound in the cited preprint and derives it from the classical orthogonality of characters. The preprint discloses the use of AI research agents and has not been peer reviewed."
+      },
+      "reading": {
+        "en": {
+          "statement": "Let $G$ be a finite abelian group of order $n$, let $\\chi$ be a nontrivial character of $G$ and let $A\\subseteq G$ have $M\\ge 3n/4$ elements. Then $$\\left|\\sum_{a\\in A}\\chi(a)\\right|\\le n-M\\le\\frac{M}{3}.$$",
+          "title": "Character sums over large subsets of a finite abelian group",
+          "value": "The bound is a reusable quantitative form of orthogonality: removing at most a quarter of a group cannot leave a large character sum. It is the single input from character theory in the proof of the block estimate."
+        },
+        "zh": {
+          "statement": "设 $G$ 是 $n$ 阶有限阿贝尔群，$\\chi$ 是 $G$ 的非平凡特征，$A\\subseteq G$ 有 $M\\ge 3n/4$ 个元素。则 $$\\left|\\sum_{a\\in A}\\chi(a)\\right|\\le n-M\\le\\frac{M}{3}.$$",
+          "title": "有限阿贝尔群大子集上的特征和估计",
+          "value": "这是正交性的一个可复用的定量形式：从群中去掉至多四分之一的元素后，特征和不可能很大。分块估计的证明中只在这里用到特征理论。"
+        }
+      }
+    }
+  }
 }
